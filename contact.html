@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us | Pulse Trip</title>
+<meta name="description" content="Contact Pulse Trip with a short, non-sensitive enquiry. Contact details are placeholders until the business is set up.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pulse Trip">
+<meta property="og:title" content="Contact Us | Pulse Trip">
+<meta property="og:description" content="Contact Pulse Trip with a short, non-sensitive enquiry. Contact details are placeholders until the business is set up.">
+<meta name="theme-color" content="#16866B">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/script.js" defer></script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="status-bar" role="note">Pulse Trip is in pre-launch. It is not yet registered and has no confirmed hospital partnerships.</div>
+<header class="site-header">
+<div class="wrap header-in">
+<a class="brand" href="index.html" aria-label="Pulse Trip home"><img src="images/logo.svg" alt="" width="40" height="40"><span>Pulse Trip</span></a>
+<button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+<nav id="site-nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="treatments.html">Treatments</a></li><li><a href="why-india.html">Why India</a></li><li><a href="travel-services.html">Travel Services</a></li><li><a href="patient-journey.html">Patient Journey</a></li><li><a href="hospital-partners.html">Hospital Partners</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul></nav>
+</div>
+</header>
+<main id="main">
+<section class="page-hero"><div class="wrap"><h1>Contact Pulse Trip</h1><p class="lead">Send a short, non-sensitive enquiry. We welcome enquiries from many countries.</p></div></section>
+<section class="section"><div class="wrap two-col">
+<div>
+<h2>Enquiry form</h2>
+<div class="notice"><strong>This form does not send anything by itself.</strong> This website has no server. After you complete it, you will be given a message to send yourself by WhatsApp or email, or to copy. Your enquiry is only received once you send it. <strong>Please do not enter medical records, diagnoses, passport details or payment information.</strong></div>
+<form id="enquiry-form" novalidate>
+<div class="field"><label for="name">Full name <span aria-hidden="true">*</span></label><input id="name" name="name" type="text" autocomplete="name" required><p class="err" id="name-err" role="alert"></p></div>
+<div class="field"><label for="country">Country <span aria-hidden="true">*</span></label><input id="country" name="country" type="text" autocomplete="country-name" required><p class="err" id="country-err" role="alert"></p></div>
+<div class="field"><label for="method">Preferred contact method <span aria-hidden="true">*</span></label>
+<select id="method" name="method" required><option value="">Select&hellip;</option><option>WhatsApp</option><option>Email</option><option>Phone call</option></select><p class="err" id="method-err" role="alert"></p></div>
+<div class="field"><label for="interest">Broad area of interest <span aria-hidden="true">*</span></label>
+<select id="interest" name="interest" required><option value="">Select&hellip;</option><option>Cardiology</option><option>Oncology</option><option>Orthopaedics</option><option>Fertility and IVF</option><option>Dental treatment</option><option>Neurology and Neurosurgery</option><option>Cosmetic and Plastic Surgery</option><option>Kidney and Urology</option><option>Gastroenterology</option><option>Ophthalmology</option><option>Spine surgery</option><option>Bariatric / weight-loss surgery</option><option>General surgery</option><option>Preventive healthcare and health checkups</option><option>Wellness and rehabilitation</option><option>Travel coordination only</option><option>Hospital / provider collaboration</option><option>Other</option></select><p class="err" id="interest-err" role="alert"></p></div>
+<div class="field"><label for="message">Short message (non-sensitive)</label><textarea id="message" name="message" rows="4" maxlength="600" placeholder="For example: I would like to understand the process."></textarea><p class="hint">Max 600 characters. No medical details, please.</p></div>
+<div class="field check"><input id="consent" name="consent" type="checkbox" required><label for="consent">I understand that this form does not send my enquiry, and that I should not include sensitive information. <span aria-hidden="true">*</span></label><p class="err" id="consent-err" role="alert"></p></div>
+<button class="btn" type="submit">Prepare my enquiry</button>
+</form>
+<div id="handoff" class="handoff" hidden tabindex="-1" aria-live="polite">
+<h3>Your enquiry is ready to send</h3>
+<p><strong>It has not been sent yet.</strong> Choose how to send it:</p>
+<pre id="handoff-text"></pre>
+<p class="actions" id="handoff-actions"></p>
+<p class="small" id="handoff-note"></p>
+</div>
+</div>
+<aside>
+<h2>Contact details</h2>
+<ul class="contact-list">
+<li><strong>WhatsApp:</strong> <span class="ph">[Business WhatsApp number &ndash; coming soon]</span></li>
+<li><strong>Email:</strong> <span class="ph">[Business email &ndash; coming soon]</span></li>
+<li><strong>Phone:</strong> <span class="ph">[Business phone &ndash; coming soon]</span></li>
+<li><strong>Proposed base:</strong> Vijayawada, Andhra Pradesh, India</li>
+</ul>
+<p class="small">Contact details will be published once a dedicated business number and email are set up and tested.</p>
+<h2>Countries</h2>
+<p class="small">We can receive international enquiries, for example from Bangladesh, Nepal, Nigeria, Kenya, Sri Lanka, Maldives, Tanzania, Ethiopia, Uganda, Ghana, UAE, Saudi Arabia, Oman and Qatar. Pulse Trip must verify country-specific requirements before offering services in any market.</p>
+<h2>Medical records</h2>
+<p class="small">Secure sharing of records will be arranged separately after initial contact, explanation of purpose, and your informed consent. Never send records through this form or public links.</p>
+</aside>
+</div></section>
+</main>
+<footer class="site-footer">
+<div class="wrap foot-grid">
+<div><div class="brand brand-foot"><img src="images/logo.svg" alt="" width="36" height="36"><span>Pulse Trip</span></div>
+<p>Care Without Borders. Travel With Confidence.</p><p class="small">Proposed base: Vijayawada, Andhra Pradesh, India.</p></div>
+<div><h3>Explore</h3><ul><li><a href="about.html">About</a></li><li><a href="treatments.html">Treatments</a></li><li><a href="why-india.html">Why India</a></li><li><a href="travel-services.html">Travel Services</a></li><li><a href="patient-journey.html">Patient Journey</a></li><li><a href="hospital-partners.html">Hospital Partners</a></li></ul></div>
+<div><h3>Legal</h3><ul><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="terms.html">Terms</a></li><li><a href="medical-disclaimer.html">Medical Disclaimer</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+</div>
+<div class="wrap foot-note"><p><strong>Important:</strong> Pulse Trip is a facilitator, not a hospital, clinic, doctor or healthcare provider. It does not give medical advice. Pre-registration business; no confirmed hospital partnerships.</p>
+<p class="small">&copy; <span data-year>2026</span> Pulse Trip. All rights reserved.</p></div>
+</footer>
+</body>
+</html>
