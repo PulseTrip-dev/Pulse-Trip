@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Pulse Trip logo">
+<title>Pulse Trip</title>
+<circle cx="32" cy="32" r="28" fill="#F2F7F4" stroke="#163D50" stroke-width="3"/>
+<ellipse cx="32" cy="32" rx="12" ry="28" fill="none" stroke="#163D50" stroke-width="2" opacity=".35"/>
+<path d="M4 32h56" stroke="#163D50" stroke-width="2" opacity=".35"/>
+<path d="M8 36h12l5-12 7 20 5-14 3 6h16" fill="none" stroke="#16866B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44 10l10 3-9 8 2 6-4-1-3-6-6 5 1 4-3-1-1-5 6-9z" fill="#163D50" transform="rotate(8 46 16)"/>
+</svg>
