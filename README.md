@@ -13,6 +13,13 @@ Open `index.html` in Chrome (or use the VS Code "Live Server" extension).
 2. Settings > Pages > Deploy from a branch > `main` and `/(root)` > Save.
 3. Open `https://YOUR-USERNAME.github.io/pulse-trip/` and test on a phone.
 
+## Optional features (all off until configured in `js/script.js` CONFIG)
+- `whatsappNumber`: shows a floating WhatsApp button and a WhatsApp option in the form.
+- `email`: adds an email option in the form.
+- `sheetEndpoint`: turns the form into Submit enquiry, saved to Google Sheets. Follow `google-apps-script/SETUP.md`.
+- `instagramUrl`, `linkedinUrl`, `facebookUrl`: footer links appear only when filled.
+- After buying your domain, update the `og:image` address in each page's `<head>` (currently the github.io address).
+
 ## Before launch
 - Add real contact details: edit `CONFIG` at the top of `js/script.js` (WhatsApp number digits only, and email), then replace the `[... coming soon]` placeholders in `contact.html`, `privacy-policy.html` and `terms.html`. Test them first.
 - Get legal review of `privacy-policy.html`, `terms.html` and `medical-disclaimer.html`, then remove the red draft notes.

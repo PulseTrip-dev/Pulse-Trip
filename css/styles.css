@@ -101,3 +101,13 @@ input[aria-invalid=true],select[aria-invalid=true]{border-color:#b3261e}
 .foot-note{border-top:1px solid #2c4a5a;margin-top:1.5rem;padding-top:1rem;font-size:.9rem}
 .site-footer .small{color:#b8cdc6}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+.social{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem!important}
+.social[hidden]{display:none}
+.social a{display:inline-block;padding:.35rem .8rem;border:1px solid #2c4a5a;border-radius:999px;text-decoration:none;font-size:.9rem}
+.social a:hover{background:#16866B;color:#fff}
+.wa-float{position:fixed;right:1rem;bottom:1rem;background:#25D366;color:#073b1a;font-weight:700;padding:.8rem 1.1rem;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:60}
+.wa-float[hidden]{display:none}
+.wa-float:hover{background:#1ebe5b;color:#073b1a}
+.ok{border-color:#16866B}
+.bad{border-color:#b3261e;background:#fdecea}

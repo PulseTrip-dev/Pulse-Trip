@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#F2F7F4"/>
+<rect width="1200" height="14" fill="#16866B"/>
+<g transform="translate(90 150) scale(3.4)">
+<circle cx="32" cy="32" r="28" fill="#fff" stroke="#163D50" stroke-width="3"/>
+<ellipse cx="32" cy="32" rx="12" ry="28" fill="none" stroke="#163D50" stroke-width="2" opacity=".35"/>
+<path d="M4 32h56" stroke="#163D50" stroke-width="2" opacity=".35"/>
+<path d="M8 36h12l5-12 7 20 5-14 3 6h16" fill="none" stroke="#16866B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M55 7L25 22l9 6zM36 30l1 11 6-8z" fill="#163D50"/>
+</g>
+<text x="360" y="260" font-family="Helvetica,Arial,sans-serif" font-size="96" font-weight="700" fill="#163D50">Pulse <tspan fill="#16866B">Trip</tspan></text>
+<text x="362" y="330" font-family="Helvetica,Arial,sans-serif" font-size="38" fill="#163D50">Care Without Borders.</text>
+<text x="362" y="380" font-family="Helvetica,Arial,sans-serif" font-size="38" fill="#163D50">Travel With Confidence.</text>
+<text x="362" y="450" font-family="Helvetica,Arial,sans-serif" font-size="26" fill="#4a5c64">Medical tourism facilitation · Vijayawada, India (pre-launch)</text>
+</svg>
